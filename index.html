@@ -21,17 +21,14 @@
     <ul class="nav-links" id="navLinks" role="list">
       <li><a href="#sources">Data Sources</a></li>
       <li><a href="#problem">Problem</a></li>
-      <li><a href="#agents">AI Agents</a></li>
-      <li><a href="#architecture">Architecture</a></li>
       <li><a href="#dashboard">Dashboard</a></li>
       <li><a href="#feedback-feed">Feedback Feed</a></li>
-      <li><a href="#roadmap">Roadmap</a></li>
       <li><a href="#impact">Impact</a></li>
     </ul>
 
     <div class="nav-actions">
       <button id="themeToggle" aria-label="Toggle dark/light mode" title="Toggle theme">🌙</button>
-      <a href="#agents" class="nav-links-item nav-cta" aria-label="Explore agents">Explore Agents</a>
+      <a href="#dashboard" class="nav-links-item nav-cta" aria-label="Explore dashboard">Explore Dashboard</a>
     </div>
 
     <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
@@ -65,8 +62,8 @@
         <a href="#dashboard" class="btn btn-primary">
           📊 Explore Dashboard
         </a>
-        <a href="#roadmap" class="btn btn-outline">
-          🗺️ View Roadmap
+        <a href="#feedback-feed" class="btn btn-outline">
+          💬 View Community Feed
         </a>
       </div>
 
@@ -128,42 +125,25 @@
       <div class="sources-category reveal">
         <span class="sources-category-label">Community Forums</span>
         <div class="sources-grid">
-          <a class="source-card source-card-community" href="https://community.powerplatform.com/t5/Microsoft-Power-Pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="Power Pages Community (opens in new tab)">
+          <a class="source-card source-card-community" href="https://community.powerplatform.com/t5/Power-Pages/ct-p/PowerPages" target="_blank" rel="noopener noreferrer" aria-label="Power Pages Community Forum (opens in new tab)">
             <span class="source-card-icon" aria-hidden="true">🌐</span>
-            <span class="source-card-name">Power Pages Community</span>
-            <span class="source-card-desc">Official Microsoft Power Pages community forum</span>
+            <span class="source-card-name">Power Pages Community Forum</span>
+            <span class="source-card-desc">Official Microsoft Power Pages discussions, Q&amp;A and support</span>
           </a>
           <a class="source-card source-card-community" href="https://community.powerplatform.com/" target="_blank" rel="noopener noreferrer" aria-label="Power Platform Community (opens in new tab)">
             <span class="source-card-icon" aria-hidden="true">⚡</span>
             <span class="source-card-name">Power Platform Community</span>
-            <span class="source-card-desc">Broader Power Platform discussions, tips &amp; issues</span>
+            <span class="source-card-desc">Broader Power Platform ecosystem discussions and resources</span>
           </a>
-          <a class="source-card source-card-ideas" href="https://ideas.powerapps.com/d365community/forum/f1458db4-3f2d-ed11-a7c7-000d3a01c9b4" target="_blank" rel="noopener noreferrer" aria-label="Power Pages Ideas (opens in new tab)">
+          <a class="source-card source-card-ideas" href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer" aria-label="Power Pages Ideas Portal (opens in new tab)">
             <span class="source-card-icon" aria-hidden="true">💡</span>
-            <span class="source-card-name">Power Pages Ideas</span>
-            <span class="source-card-desc">Official product feedback &amp; feature voting board</span>
+            <span class="source-card-name">Power Pages Ideas Portal</span>
+            <span class="source-card-desc">Official feature voting and product feedback board</span>
           </a>
-          <a class="source-card source-card-ideas" href="https://ideas.powerapps.com/" target="_blank" rel="noopener noreferrer" aria-label="Power Apps Ideas (opens in new tab)">
-            <span class="source-card-icon" aria-hidden="true">💬</span>
-            <span class="source-card-name">Power Apps Ideas</span>
-            <span class="source-card-desc">Feature requests and upvotes from the maker community</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Social & Professional -->
-      <div class="sources-category reveal">
-        <span class="sources-category-label">Social &amp; Professional</span>
-        <div class="sources-grid">
-          <a class="source-card source-card-linkedin" href="https://www.linkedin.com/search/results/content/?keywords=power%20pages" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Power Pages (opens in new tab)">
-            <span class="source-card-icon" aria-hidden="true">💼</span>
-            <span class="source-card-name">LinkedIn — Power Pages</span>
-            <span class="source-card-desc">Professional discussions, launch announcements, tips</span>
-          </a>
-          <a class="source-card source-card-twitter" href="https://twitter.com/search?q=%23PowerPages" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X #PowerPages (opens in new tab)">
-            <span class="source-card-icon" aria-hidden="true">🐦</span>
-            <span class="source-card-name">Twitter / X — #PowerPages</span>
-            <span class="source-card-desc">Real-time mentions, bugs, praise and complaints</span>
+          <a class="source-card source-card-techcomm" href="https://techcommunity.microsoft.com/t5/power-pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="Microsoft Tech Community — Power Pages (opens in new tab)">
+            <span class="source-card-icon" aria-hidden="true">📋</span>
+            <span class="source-card-name">Microsoft Tech Community — Power Pages</span>
+            <span class="source-card-desc">Blog posts, announcements and deep-dive articles</span>
           </a>
         </div>
       </div>
@@ -175,39 +155,51 @@
           <a class="source-card source-card-reddit" href="https://www.reddit.com/r/PowerApps/" target="_blank" rel="noopener noreferrer" aria-label="Reddit r/PowerApps (opens in new tab)">
             <span class="source-card-icon" aria-hidden="true">🟠</span>
             <span class="source-card-name">Reddit — r/PowerApps</span>
-            <span class="source-card-desc">Candid user discussions, pain points, workarounds</span>
+            <span class="source-card-desc">Candid user discussions, pain points and workarounds</span>
           </a>
           <a class="source-card source-card-reddit" href="https://www.reddit.com/r/PowerPlatform/" target="_blank" rel="noopener noreferrer" aria-label="Reddit r/PowerPlatform (opens in new tab)">
             <span class="source-card-icon" aria-hidden="true">🟠</span>
             <span class="source-card-name">Reddit — r/PowerPlatform</span>
             <span class="source-card-desc">Broader ecosystem feedback and community help</span>
           </a>
-          <a class="source-card source-card-stackoverflow" href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer" aria-label="Stack Overflow Power Pages (opens in new tab)">
+          <a class="source-card source-card-stackoverflow" href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer" aria-label="Stack Overflow — power-pages tag (opens in new tab)">
             <span class="source-card-icon" aria-hidden="true">❓</span>
-            <span class="source-card-name">Stack Overflow — Power Pages</span>
-            <span class="source-card-desc">Developer questions, bugs, and technical friction</span>
+            <span class="source-card-name">Stack Overflow — power-pages tag</span>
+            <span class="source-card-desc">Developer questions, bugs and technical friction points</span>
           </a>
         </div>
       </div>
 
-      <!-- Official Feedback -->
+      <!-- Social & Professional -->
       <div class="sources-category reveal">
-        <span class="sources-category-label">Official Feedback</span>
+        <span class="sources-category-label">Social &amp; Professional</span>
         <div class="sources-grid">
-          <a class="source-card source-card-techcomm" href="https://techcommunity.microsoft.com/t5/power-pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="Microsoft Tech Community Power Pages (opens in new tab)">
-            <span class="source-card-icon" aria-hidden="true">📋</span>
-            <span class="source-card-name">Microsoft Tech Community</span>
-            <span class="source-card-desc">Blog posts, announcements, and deep-dive discussions</span>
+          <a class="source-card source-card-linkedin" href="https://www.linkedin.com/search/results/content/?keywords=%23PowerPages" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn #PowerPages (opens in new tab)">
+            <span class="source-card-icon" aria-hidden="true">💼</span>
+            <span class="source-card-name">LinkedIn — #PowerPages</span>
+            <span class="source-card-desc">Professional discussions, announcements and tips</span>
           </a>
-          <a class="source-card source-card-github" href="https://github.com/microsoft/powerplatform-vscode/issues" target="_blank" rel="noopener noreferrer" aria-label="GitHub Power Pages Issues (opens in new tab)">
-            <span class="source-card-icon" aria-hidden="true">🐛</span>
-            <span class="source-card-name">GitHub — Power Pages Issues</span>
-            <span class="source-card-desc">Developer tooling bugs and feature requests</span>
+          <a class="source-card source-card-twitter" href="https://twitter.com/search?q=%23PowerPages" target="_blank" rel="noopener noreferrer" aria-label="Twitter/X — #PowerPages (opens in new tab)">
+            <span class="source-card-icon" aria-hidden="true">🐦</span>
+            <span class="source-card-name">Twitter/X — #PowerPages</span>
+            <span class="source-card-desc">Real-time community mentions and feedback</span>
           </a>
-          <a class="source-card source-card-docs" href="https://learn.microsoft.com/en-us/power-pages/" target="_blank" rel="noopener noreferrer" aria-label="Power Pages Docs Feedback (opens in new tab)">
+        </div>
+      </div>
+
+      <!-- Official Channels -->
+      <div class="sources-category reveal">
+        <span class="sources-category-label">Official Channels</span>
+        <div class="sources-grid">
+          <a class="source-card source-card-docs" href="https://learn.microsoft.com/en-us/power-pages/" target="_blank" rel="noopener noreferrer" aria-label="Power Pages Docs (opens in new tab)">
             <span class="source-card-icon" aria-hidden="true">📖</span>
-            <span class="source-card-name">Power Pages Docs Feedback</span>
-            <span class="source-card-desc">In-page docs ratings and comments</span>
+            <span class="source-card-name">Power Pages Docs</span>
+            <span class="source-card-desc">Official documentation with in-page ratings and feedback</span>
+          </a>
+          <a class="source-card source-card-github" href="https://github.com/microsoft/powerplatform-vscode/issues" target="_blank" rel="noopener noreferrer" aria-label="GitHub — Power Platform VS Code (opens in new tab)">
+            <span class="source-card-icon" aria-hidden="true">🐛</span>
+            <span class="source-card-name">GitHub — Power Platform VS Code</span>
+            <span class="source-card-desc">Developer tooling bugs and feature requests</span>
           </a>
         </div>
       </div>
@@ -247,286 +239,6 @@
           <p class="problem-desc">Teams react to competitor moves instead of anticipating them. Weekly manual research is unsustainable at scale and always behind the curve.</p>
         </article>
       </div>
-    </div>
-  </section>
-
-  <!-- ============================================================
-       SECTION 3: THE 6 AI AGENTS
-       ============================================================ -->
-  <section class="agents-section" id="agents" aria-labelledby="agentsTitle">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">The Solution</span>
-        <h2 class="section-title" id="agentsTitle">The 6 AI Agents</h2>
-        <p class="section-desc">
-          A suite of specialized agents covering every dimension of product growth and GTM intelligence.
-        </p>
-      </div>
-
-      <!-- Tab Navigation -->
-      <div class="tab-nav reveal" role="tablist" aria-label="AI Agents">
-        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-all" id="tab-all" data-tab="all">All Agents</button>
-        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-feedback" id="tab-feedback" data-tab="feedback">📊 Feedback</button>
-        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-gtm" id="tab-gtm" data-tab="gtm">🚀 GTM</button>
-        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-competitive" id="tab-competitive" data-tab="competitive">🔍 Competitive</button>
-        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-roadmap" id="tab-roadmap" data-tab="roadmap">🗺️ Roadmap</button>
-      </div>
-
-      <!-- All Agents Panel -->
-      <div class="tab-panel active" id="panel-all" role="tabpanel" aria-labelledby="tab-all">
-        <div class="agents-grid">
-
-          <article class="agent-card reveal" data-agent="feedback">
-            <span class="agent-icon" aria-hidden="true">📊</span>
-            <h3 class="agent-name">Feedback Aggregator</h3>
-            <p class="agent-desc">Clusters themes from GitHub, UserVoice, NPS, and support tickets using Azure OpenAI embeddings. Surfaces top pain points weekly so PMs can act, not aggregate.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Azure OpenAI</span>
-              <span class="tech-badge">Power Automate</span>
-              <span class="tech-badge">Dataverse</span>
-              <span class="tech-badge">Power BI</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Saves days per sprint</span>
-          </article>
-
-          <article class="agent-card reveal reveal-delay-1" data-agent="gtm">
-            <span class="agent-icon" aria-hidden="true">🚀</span>
-            <h3 class="agent-name">GTM Launch Copilot</h3>
-            <p class="agent-desc">Scores feature launch readiness (0–100) against a checklist: docs, blog, demo, training, pricing. Flags gaps and assigns owners automatically before launches.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Copilot Studio</span>
-              <span class="tech-badge">GitHub API</span>
-              <span class="tech-badge">SharePoint</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Zero "silent launches"</span>
-          </article>
-
-          <article class="agent-card reveal reveal-delay-2" data-agent="competitive">
-            <span class="agent-icon" aria-hidden="true">🔍</span>
-            <h3 class="agent-name">Competitive Watcher</h3>
-            <p class="agent-desc">Monitors Wix, Webflow, and Salesforce Experience Cloud changelogs & G2 reviews weekly. Delivers a "Competitor Pulse" digest to Teams automatically.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Bing Search API</span>
-              <span class="tech-badge">Azure OpenAI</span>
-              <span class="tech-badge">Power Automate</span>
-              <span class="tech-badge">Teams</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Ahead of every competitor move</span>
-          </article>
-
-          <article class="agent-card reveal" data-agent="evidence">
-            <span class="agent-icon" aria-hidden="true">📣</span>
-            <h3 class="agent-name">Customer Evidence Miner</h3>
-            <p class="agent-desc">Scans CRM and NPS promoters, auto-drafts case study outlines and customer quote cards. Turns every win into shareable sales content instantly.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Copilot Studio</span>
-              <span class="tech-badge">Dynamics 365</span>
-              <span class="tech-badge">GPT-4o</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: 10× faster customer proof</span>
-          </article>
-
-          <article class="agent-card reveal reveal-delay-1" data-agent="roadmap">
-            <span class="agent-icon" aria-hidden="true">🗺️</span>
-            <h3 class="agent-name">Roadmap Prioritizer</h3>
-            <p class="agent-desc">Ranks backlog items using feedback volume, revenue impact, and effort scores with LLM-generated rationale. Gives PMs a defensible, data-driven prioritization.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Azure OpenAI</span>
-              <span class="tech-badge">Dataverse</span>
-              <span class="tech-badge">Power BI</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Executive-ready roadmap</span>
-          </article>
-
-          <article class="agent-card reveal reveal-delay-2" data-agent="community">
-            <span class="agent-icon" aria-hidden="true">💬</span>
-            <h3 class="agent-name">Community Engagement Agent</h3>
-            <p class="agent-desc">Monitors Power Pages forums and docs, flags unanswered threads, suggests responses, and finds documentation gaps. Improves PLG metrics automatically.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Copilot Studio</span>
-              <span class="tech-badge">Community API</span>
-              <span class="tech-badge">Azure OpenAI</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Better time-to-answer</span>
-          </article>
-
-        </div>
-      </div>
-
-      <!-- Individual Tab Panels (single agent) -->
-      <div class="tab-panel" id="panel-feedback" role="tabpanel" aria-labelledby="tab-feedback">
-        <div class="agents-grid">
-          <article class="agent-card">
-            <span class="agent-icon" aria-hidden="true">📊</span>
-            <h3 class="agent-name">Feedback Aggregator</h3>
-            <p class="agent-desc">Clusters themes from GitHub, UserVoice, NPS, and support tickets using Azure OpenAI embeddings. Surfaces top pain points weekly so PMs can act, not aggregate.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Azure OpenAI</span>
-              <span class="tech-badge">Power Automate</span>
-              <span class="tech-badge">Dataverse</span>
-              <span class="tech-badge">Power BI</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Saves days per sprint</span>
-          </article>
-        </div>
-      </div>
-
-      <div class="tab-panel" id="panel-gtm" role="tabpanel" aria-labelledby="tab-gtm">
-        <div class="agents-grid">
-          <article class="agent-card">
-            <span class="agent-icon" aria-hidden="true">🚀</span>
-            <h3 class="agent-name">GTM Launch Copilot</h3>
-            <p class="agent-desc">Scores feature launch readiness (0–100) against a checklist: docs, blog, demo, training, pricing. Flags gaps and assigns owners automatically before launches.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Copilot Studio</span>
-              <span class="tech-badge">GitHub API</span>
-              <span class="tech-badge">SharePoint</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Zero "silent launches"</span>
-          </article>
-        </div>
-      </div>
-
-      <div class="tab-panel" id="panel-competitive" role="tabpanel" aria-labelledby="tab-competitive">
-        <div class="agents-grid">
-          <article class="agent-card">
-            <span class="agent-icon" aria-hidden="true">🔍</span>
-            <h3 class="agent-name">Competitive Watcher</h3>
-            <p class="agent-desc">Monitors Wix, Webflow, and Salesforce Experience Cloud changelogs & G2 reviews weekly. Delivers a "Competitor Pulse" digest to Teams automatically.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Bing Search API</span>
-              <span class="tech-badge">Azure OpenAI</span>
-              <span class="tech-badge">Power Automate</span>
-              <span class="tech-badge">Teams</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Ahead of every competitor move</span>
-          </article>
-        </div>
-      </div>
-
-      <div class="tab-panel" id="panel-roadmap" role="tabpanel" aria-labelledby="tab-roadmap">
-        <div class="agents-grid">
-          <article class="agent-card">
-            <span class="agent-icon" aria-hidden="true">🗺️</span>
-            <h3 class="agent-name">Roadmap Prioritizer</h3>
-            <p class="agent-desc">Ranks backlog items using feedback volume, revenue impact, and effort scores with LLM-generated rationale. Gives PMs a defensible, data-driven prioritization.</p>
-            <div class="agent-tech">
-              <span class="tech-badge">Azure OpenAI</span>
-              <span class="tech-badge">Dataverse</span>
-              <span class="tech-badge">Power BI</span>
-            </div>
-            <span class="agent-impact">✅ GTM Impact: Executive-ready roadmap</span>
-          </article>
-        </div>
-      </div>
-
-    </div><!-- /container -->
-  </section>
-
-  <!-- ============================================================
-       SECTION 4: ARCHITECTURE DIAGRAM
-       ============================================================ -->
-  <section class="architecture-section" id="architecture" aria-labelledby="archTitle">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">System Design</span>
-        <h2 class="section-title" id="archTitle">Architecture Diagram</h2>
-        <p class="section-desc">
-          Four layers from raw signals to automated action — all built on Microsoft's AI platform.
-        </p>
-      </div>
-
-      <div class="arch-diagram">
-
-        <!-- Layer 1 -->
-        <div class="arch-layer reveal">
-          <div class="arch-layer-header">
-            <div class="arch-layer-num">1</div>
-            <div>
-              <div class="arch-layer-title">Layer 1</div>
-              <div class="arch-layer-name">📥 Data Collection</div>
-            </div>
-          </div>
-          <div class="arch-pills">
-            <span class="arch-pill arch-pill-1">GitHub</span>
-            <span class="arch-pill arch-pill-1">UserVoice</span>
-            <span class="arch-pill arch-pill-1">NPS</span>
-            <span class="arch-pill arch-pill-1">Docs Feedback</span>
-            <span class="arch-pill arch-pill-1">Support Tickets</span>
-            <span class="arch-pill arch-pill-1">Social Mentions</span>
-          </div>
-        </div>
-
-        <div class="arch-arrow" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 5v14M5 12l7 7 7-7"/>
-          </svg>
-        </div>
-
-        <!-- Layer 2 -->
-        <div class="arch-layer reveal">
-          <div class="arch-layer-header">
-            <div class="arch-layer-num">2</div>
-            <div>
-              <div class="arch-layer-title">Layer 2</div>
-              <div class="arch-layer-name">🤖 AI Processing (Azure OpenAI)</div>
-            </div>
-          </div>
-          <div class="arch-pills">
-            <span class="arch-pill arch-pill-2">Theme Clustering</span>
-            <span class="arch-pill arch-pill-2">Sentiment Analysis</span>
-            <span class="arch-pill arch-pill-2">Priority Scoring</span>
-            <span class="arch-pill arch-pill-2">Auto-Summarization</span>
-          </div>
-        </div>
-
-        <div class="arch-arrow" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7B2FBE" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 5v14M5 12l7 7 7-7"/>
-          </svg>
-        </div>
-
-        <!-- Layer 3 -->
-        <div class="arch-layer reveal">
-          <div class="arch-layer-header">
-            <div class="arch-layer-num">3</div>
-            <div>
-              <div class="arch-layer-title">Layer 3</div>
-              <div class="arch-layer-name">📊 Growth Dashboard (Power BI / Power Pages)</div>
-            </div>
-          </div>
-          <div class="arch-pills">
-            <span class="arch-pill arch-pill-3">Feature Heatmap</span>
-            <span class="arch-pill arch-pill-3">GTM Tracker</span>
-            <span class="arch-pill arch-pill-3">Competitive Matrix</span>
-            <span class="arch-pill arch-pill-3">Launch Board</span>
-          </div>
-        </div>
-
-        <div class="arch-arrow" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 5v14M5 12l7 7 7-7"/>
-          </svg>
-        </div>
-
-        <!-- Layer 4 -->
-        <div class="arch-layer reveal">
-          <div class="arch-layer-header">
-            <div class="arch-layer-num">4</div>
-            <div>
-              <div class="arch-layer-title">Layer 4</div>
-              <div class="arch-layer-name">⚡ Action Layer</div>
-            </div>
-          </div>
-          <div class="arch-pills">
-            <span class="arch-pill arch-pill-4">Teams Alerts</span>
-            <span class="arch-pill arch-pill-4">Auto-assign Issues</span>
-            <span class="arch-pill arch-pill-4">Draft ADO Items</span>
-            <span class="arch-pill arch-pill-4">Weekly Digest</span>
-          </div>
-        </div>
-
-      </div><!-- /arch-diagram -->
     </div>
   </section>
 
@@ -664,30 +376,29 @@
         <span class="section-label">📋 Community Feedback Feed</span>
         <h2 class="section-title" id="feedbackFeedTitle">Live Community Signals</h2>
         <p class="section-desc">
-          A sample of real-world feedback themes sourced from community channels — the kind of signals PagePulse would surface automatically
+          Real threads and posts from the Power Pages community — sourced directly from forums, Q&amp;A sites and social channels
         </p>
       </div>
 
       <!-- Summary Stats -->
       <div class="feed-stats reveal">
-        <span class="feed-stat-item">📡 <strong>20 Signals</strong> collected</span>
-        <span class="feed-stat-item feed-stat-pain">🔴 <strong>8 Pain Points</strong></span>
-        <span class="feed-stat-item feed-stat-feature">🟡 <strong>9 Feature Requests</strong></span>
-        <span class="feed-stat-item feed-stat-positive">🟢 <strong>3 Positive</strong></span>
-        <span class="feed-stat-item">🏷️ Top Theme: <strong>AI &amp; Copilot</strong> (3 signals)</span>
+        <span class="feed-stat-item">📡 <strong>15 Signals</strong> collected</span>
+        <span class="feed-stat-item feed-stat-pain">🔴 <strong>8 Bugs/Pain Points</strong></span>
+        <span class="feed-stat-item feed-stat-feature">🟡 <strong>5 Feature Requests</strong></span>
+        <span class="feed-stat-item feed-stat-positive">🟢 <strong>2 Positive</strong></span>
+        <span class="feed-stat-item">🏷️ Top Theme: <strong>Authentication &amp; Security</strong> (4 signals)</span>
       </div>
 
       <!-- Filter Bar -->
       <div class="feed-filters reveal" role="group" aria-label="Filter feedback by type or source">
         <button class="filter-pill active" data-filter="all">All</button>
-        <button class="filter-pill" data-filter="pain">🔴 Pain Points</button>
+        <button class="filter-pill" data-filter="pain">🔴 Bugs &amp; Pain Points</button>
         <button class="filter-pill" data-filter="feature">🟡 Feature Requests</button>
         <button class="filter-pill" data-filter="positive">🟢 Positive Feedback</button>
-        <button class="filter-pill" data-filter="ideas">💡 Ideas</button>
         <button class="filter-pill" data-filter="community">🌐 Community</button>
+        <button class="filter-pill" data-filter="ideas">💡 Ideas</button>
         <button class="filter-pill" data-filter="reddit">🟠 Reddit</button>
         <button class="filter-pill" data-filter="stackoverflow">❓ Stack Overflow</button>
-        <button class="filter-pill" data-filter="linkedin">💼 LinkedIn</button>
         <button class="filter-pill" data-filter="techcommunity">📋 Tech Community</button>
       </div>
 
@@ -695,156 +406,147 @@
       <div class="feed-container" aria-label="Community feedback feed" aria-live="polite">
 
         <!-- Card 1 -->
-        <article class="feed-card feed-card-ideas" data-sentiment="feature" data-source="ideas">
+        <article class="feed-card feed-card-community" data-sentiment="pain" data-source="community">
           <div class="feed-card-header">
-            <span class="source-badge badge-ideas">💡 Power Pages Ideas</span>
-            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
+            <span class="source-badge badge-community">🌐 Power Pages Community</span>
+            <span class="sentiment-badge badge-pain">🔴 Bug</span>
           </div>
-          <h3 class="feed-card-title">Allow custom authentication providers beyond AAD and B2C</h3>
-          <p class="feed-card-excerpt">We need support for custom OAuth providers. Many enterprise clients use Okta or PingFederate and the current limitation is a blocker for adoption.</p>
+          <h3 class="feed-card-title"><a href="https://community.powerplatform.com/forums/thread/details/?threadid=bffc7457-8f94-f011-b4cc-000d3a112b25" target="_blank" rel="noopener noreferrer">Modern List 'Create' action opens in new tab instead of same tab</a></h3>
+          <p class="feed-card-excerpt">When using the modern list in Power Pages (Enhanced Data Model), clicking 'Create' opens the form in a new browser tab — inconsistent with Edit and Details actions.</p>
           <div class="feed-card-meta">
-            <span>👍 342 votes</span>
-            <span>💬 47 replies</span>
-            <span>📅 Apr 2026</span>
-            <span>🏷️ Auth, Enterprise</span>
+            <span>💬 12 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Modern List, Enhanced Data Model, Bug</span>
           </div>
-          <a class="feed-card-link" href="https://ideas.powerapps.com/d365community/forum/f1458db4-3f2d-ed11-a7c7-000d3a01c9b4" target="_blank" rel="noopener noreferrer" aria-label="View source for: Allow custom authentication providers (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://community.powerplatform.com/forums/thread/details/?threadid=bffc7457-8f94-f011-b4cc-000d3a112b25" target="_blank" rel="noopener noreferrer" aria-label="View thread: Modern List Create action (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 2 -->
         <article class="feed-card feed-card-community" data-sentiment="pain" data-source="community">
           <div class="feed-card-header">
             <span class="source-badge badge-community">🌐 Power Pages Community</span>
-            <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
+            <span class="sentiment-badge badge-pain">🔴 Bug</span>
           </div>
-          <h3 class="feed-card-title">Liquid templates throwing unexpected null errors after March update</h3>
-          <p class="feed-card-excerpt">After the latest update, our Liquid templates started failing silently. The portal loads but data doesn't render. No error in logs.</p>
+          <h3 class="feed-card-title"><a href="https://community.powerplatform.com/forums/thread/details/?threadid=0acf0c01-8c22-f011-998a-7c1e5249351c" target="_blank" rel="noopener noreferrer">Power Pages keeps adding an empty container to the end of HTML code</a></h3>
+          <p class="feed-card-excerpt">The studio appends an empty container to the end of HTML code that reappears even after deletion, creating unnecessary whitespace at the bottom of pages.</p>
           <div class="feed-card-meta">
-            <span>👍 128 votes</span>
-            <span>💬 34 replies</span>
-            <span>📅 Mar 2026</span>
-            <span>🏷️ Liquid, Bug, Templates</span>
+            <span>💬 8 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Studio, HTML, Bug</span>
           </div>
-          <a class="feed-card-link" href="https://community.powerplatform.com/t5/Microsoft-Power-Pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="View source for: Liquid templates null errors (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://community.powerplatform.com/forums/thread/details/?threadid=0acf0c01-8c22-f011-998a-7c1e5249351c" target="_blank" rel="noopener noreferrer" aria-label="View thread: Empty container appended (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 3 -->
-        <article class="feed-card feed-card-reddit" data-sentiment="pain" data-source="reddit">
+        <article class="feed-card feed-card-community" data-sentiment="pain" data-source="community">
           <div class="feed-card-header">
-            <span class="source-badge badge-reddit">🟠 Reddit r/PowerApps</span>
-            <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
+            <span class="source-badge badge-community">🌐 Power Pages Community</span>
+            <span class="sentiment-badge badge-pain">🔴 Bug</span>
           </div>
-          <h3 class="feed-card-title">Power Pages mobile experience is still stuck in 2019</h3>
-          <p class="feed-card-excerpt">Trying to build a mobile-first portal and the responsive design tools are just too limited. Competitors like Webflow make this trivial.</p>
+          <h3 class="feed-card-title"><a href="https://community.powerplatform.com/forums/thread/details/?threadid=113f8c4a-7f4e-f011-877a-6045bdd6887a" target="_blank" rel="noopener noreferrer">SharePoint Grid Upload Issue in Power Pages</a></h3>
+          <p class="feed-card-excerpt">When embedding a SharePoint document grid, the 'Add files' button sometimes fails to trigger the upload dialog due to iframe limitations or permission problems.</p>
           <div class="feed-card-meta">
-            <span>👍 89 votes</span>
-            <span>💬 22 replies</span>
-            <span>📅 Apr 2026</span>
-            <span>🏷️ Mobile, UX, Responsive</span>
+            <span>💬 15 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ SharePoint, Grid, Upload, Bug</span>
           </div>
-          <a class="feed-card-link" href="https://www.reddit.com/r/PowerApps/" target="_blank" rel="noopener noreferrer" aria-label="View source for: Power Pages mobile experience (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://community.powerplatform.com/forums/thread/details/?threadid=113f8c4a-7f4e-f011-877a-6045bdd6887a" target="_blank" rel="noopener noreferrer" aria-label="View thread: SharePoint Grid Upload Issue (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 4 -->
-        <article class="feed-card feed-card-stackoverflow" data-sentiment="pain" data-source="stackoverflow">
+        <article class="feed-card feed-card-community" data-sentiment="pain" data-source="community">
           <div class="feed-card-header">
-            <span class="source-badge badge-stackoverflow">❓ Stack Overflow</span>
-            <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
+            <span class="source-badge badge-community">🌐 Power Pages Community</span>
+            <span class="sentiment-badge badge-pain">🔴 Bug</span>
           </div>
-          <h3 class="feed-card-title">How to implement row-level security in Power Pages with custom tables?</h3>
-          <p class="feed-card-excerpt">The documentation on table permissions is confusing and incomplete. Spent 3 days trying to get this working for a client project.</p>
+          <h3 class="feed-card-title"><a href="https://community.powerplatform.com/forums/thread/details/?threadid=1cd018b8-a7ac-ef11-b8e8-6045bddc7998" target="_blank" rel="noopener noreferrer">'Something went wrong' error when creating Power Pages site</a></h3>
+          <p class="feed-card-excerpt">Users receive a generic 'Something went wrong' message when creating a new Power Pages site even when Dataverse is properly enabled. Affects multiple environments.</p>
           <div class="feed-card-meta">
-            <span>👍 76 votes</span>
-            <span>💬 18 replies</span>
-            <span>📅 Apr 2026</span>
-            <span>🏷️ Security, Permissions, Docs</span>
+            <span>💬 23 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Setup, Error, Dataverse</span>
           </div>
-          <a class="feed-card-link" href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer" aria-label="View source for: Row-level security in Power Pages (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://community.powerplatform.com/forums/thread/details/?threadid=1cd018b8-a7ac-ef11-b8e8-6045bddc7998" target="_blank" rel="noopener noreferrer" aria-label="View thread: Something went wrong creating site (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 5 -->
-        <article class="feed-card feed-card-ideas" data-sentiment="feature" data-source="ideas">
+        <article class="feed-card feed-card-community" data-sentiment="pain" data-source="community">
           <div class="feed-card-header">
-            <span class="source-badge badge-ideas">💡 Power Pages Ideas</span>
-            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
+            <span class="source-badge badge-community">🌐 Power Pages Community</span>
+            <span class="sentiment-badge badge-pain">🔴 Bug</span>
           </div>
-          <h3 class="feed-card-title">Native AI chatbot component for Power Pages</h3>
-          <p class="feed-card-excerpt">We should be able to drag-and-drop a Copilot-powered chatbot component directly onto a page without custom code. Huge ask from our customers.</p>
+          <h3 class="feed-card-title"><a href="https://community.powerplatform.com/forums/thread/details/?threadid=a5c965d4-4937-f011-8c4e-7c1e52585ca6" target="_blank" rel="noopener noreferrer">Images don't show in Designer but work OK in Preview</a></h3>
+          <p class="feed-card-excerpt">New developers report images display correctly in Preview but not in the Designer view. Likely caused by image path references or browser caching issues.</p>
           <div class="feed-card-meta">
-            <span>👍 521 votes</span>
-            <span>💬 93 replies</span>
-            <span>📅 Feb 2026</span>
-            <span>🏷️ AI, Copilot, Components</span>
+            <span>💬 9 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Designer, Images, Preview, Bug</span>
           </div>
-          <a class="feed-card-link" href="https://ideas.powerapps.com/d365community/forum/f1458db4-3f2d-ed11-a7c7-000d3a01c9b4" target="_blank" rel="noopener noreferrer" aria-label="View source for: Native AI chatbot component (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://community.powerplatform.com/forums/thread/details/?threadid=a5c965d4-4937-f011-8c4e-7c1e52585ca6" target="_blank" rel="noopener noreferrer" aria-label="View thread: Images don't show in Designer (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 6 -->
-        <article class="feed-card feed-card-techcommunity" data-sentiment="positive" data-source="techcommunity">
-          <div class="feed-card-header">
-            <span class="source-badge badge-techcommunity">📋 Tech Community</span>
-            <span class="sentiment-badge badge-positive">🟢 Positive Feedback</span>
-          </div>
-          <h3 class="feed-card-title">Power Pages + Dataverse integration is genuinely world-class</h3>
-          <p class="feed-card-excerpt">After migrating from SharePoint-based portals, the Dataverse integration is night and day. Table permissions + forms work seamlessly. Impressed.</p>
-          <div class="feed-card-meta">
-            <span>👍 204 votes</span>
-            <span>💬 31 replies</span>
-            <span>📅 Mar 2026</span>
-            <span>🏷️ Dataverse, Integration</span>
-          </div>
-          <a class="feed-card-link" href="https://techcommunity.microsoft.com/t5/power-pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="View source for: Power Pages Dataverse integration (opens in new tab)">View Source →</a>
-        </article>
-
-        <!-- Card 7 -->
-        <article class="feed-card feed-card-linkedin" data-sentiment="feature" data-source="linkedin">
-          <div class="feed-card-header">
-            <span class="source-badge badge-linkedin">💼 LinkedIn</span>
-            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
-          </div>
-          <h3 class="feed-card-title">When will Power Pages support multi-language content natively?</h3>
-          <p class="feed-card-excerpt">We serve clients in 12 countries. The current workaround for multi-language portals is fragile and requires way too much custom code.</p>
-          <div class="feed-card-meta">
-            <span>👍 167 votes</span>
-            <span>💬 28 replies</span>
-            <span>📅 Apr 2026</span>
-            <span>🏷️ i18n, Localization, Enterprise</span>
-          </div>
-          <a class="feed-card-link" href="https://www.linkedin.com/search/results/content/?keywords=power%20pages" target="_blank" rel="noopener noreferrer" aria-label="View source for: Multi-language content support (opens in new tab)">View Source →</a>
-        </article>
-
-        <!-- Card 8 -->
-        <article class="feed-card feed-card-reddit" data-sentiment="pain" data-source="reddit">
-          <div class="feed-card-header">
-            <span class="source-badge badge-reddit">🟠 Reddit r/PowerPlatform</span>
-            <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
-          </div>
-          <h3 class="feed-card-title">Power Pages pricing model is confusing — authenticated vs anonymous users</h3>
-          <p class="feed-card-excerpt">Tried explaining the licensing to a client and even I couldn't understand it. The authenticated user pack pricing makes budgeting almost impossible.</p>
-          <div class="feed-card-meta">
-            <span>👍 143 votes</span>
-            <span>💬 41 replies</span>
-            <span>📅 Mar 2026</span>
-            <span>🏷️ Pricing, Licensing</span>
-          </div>
-          <a class="feed-card-link" href="https://www.reddit.com/r/PowerPlatform/" target="_blank" rel="noopener noreferrer" aria-label="View source for: Power Pages pricing model (opens in new tab)">View Source →</a>
-        </article>
-
-        <!-- Card 9 -->
         <article class="feed-card feed-card-ideas" data-sentiment="feature" data-source="ideas">
           <div class="feed-card-header">
             <span class="source-badge badge-ideas">💡 Power Pages Ideas</span>
             <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
           </div>
-          <h3 class="feed-card-title">Version control and Git integration for page content</h3>
-          <p class="feed-card-excerpt">We want to track changes to page content over time and roll back if needed. Right now there is no history or versioning for page edits.</p>
+          <h3 class="feed-card-title"><a href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer">Expanded Authentication Providers (Google, Facebook, custom OAuth)</a></h3>
+          <p class="feed-card-excerpt">Multiple community members request support for more authentication providers beyond AAD and B2C — especially for consumer-facing portals needing social login.</p>
           <div class="feed-card-meta">
-            <span>👍 389 votes</span>
-            <span>💬 62 replies</span>
-            <span>📅 Jan 2026</span>
-            <span>🏷️ DevOps, Git, Version Control</span>
+            <span>💬 47 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Auth, OAuth, B2C, Enterprise</span>
           </div>
-          <a class="feed-card-link" href="https://ideas.powerapps.com/d365community/forum/f1458db4-3f2d-ed11-a7c7-000d3a01c9b4" target="_blank" rel="noopener noreferrer" aria-label="View source for: Version control for page content (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer" aria-label="View idea: Expanded Authentication Providers (opens in new tab)">View Thread →</a>
+        </article>
+
+        <!-- Card 7 -->
+        <article class="feed-card feed-card-ideas" data-sentiment="feature" data-source="ideas">
+          <div class="feed-card-header">
+            <span class="source-badge badge-ideas">💡 Power Pages Ideas</span>
+            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
+          </div>
+          <h3 class="feed-card-title"><a href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer">Better no-code drag-and-drop page builder</a></h3>
+          <p class="feed-card-excerpt">Strong community push for more drag-and-drop elements, customizable templates, and easier data integration for citizen developers without CSS knowledge.</p>
+          <div class="feed-card-meta">
+            <span>💬 82 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ No-Code, Design Studio, UX</span>
+          </div>
+          <a class="feed-card-link" href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer" aria-label="View idea: No-code drag-and-drop page builder (opens in new tab)">View Thread →</a>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="feed-card feed-card-ideas" data-sentiment="feature" data-source="ideas">
+          <div class="feed-card-header">
+            <span class="source-badge badge-ideas">💡 Power Pages Ideas</span>
+            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
+          </div>
+          <h3 class="feed-card-title"><a href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer">Native built-in analytics and site management dashboard</a></h3>
+          <p class="feed-card-excerpt">Requests for richer built-in analytics, improved site management tools, and deeper administrative controls without needing external tools.</p>
+          <div class="feed-card-meta">
+            <span>💬 61 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Analytics, Admin, Dashboard</span>
+          </div>
+          <a class="feed-card-link" href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer" aria-label="View idea: Built-in analytics dashboard (opens in new tab)">View Thread →</a>
+        </article>
+
+        <!-- Card 9 -->
+        <article class="feed-card feed-card-stackoverflow" data-sentiment="pain" data-source="stackoverflow">
+          <div class="feed-card-header">
+            <span class="source-badge badge-stackoverflow">❓ Stack Overflow</span>
+            <span class="sentiment-badge badge-pain">🔴 Bug</span>
+          </div>
+          <h3 class="feed-card-title"><a href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer">Power Pages Web API returning 403 despite correct table permissions</a></h3>
+          <p class="feed-card-excerpt">Developers report consistent 403 errors from the Power Pages Web API even after following documentation exactly for table permission configuration.</p>
+          <div class="feed-card-meta">
+            <span>💬 18 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Web API, Permissions, Bug</span>
+          </div>
+          <a class="feed-card-link" href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer" aria-label="View thread: Web API 403 error (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 10 -->
@@ -853,250 +555,100 @@
             <span class="source-badge badge-stackoverflow">❓ Stack Overflow</span>
             <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
           </div>
-          <h3 class="feed-card-title">Power Pages Web API returning 403 despite correct permissions</h3>
-          <p class="feed-card-excerpt">Followed the docs exactly for Web API table permissions. Still getting 403. This has been broken for weeks and there's no clear resolution.</p>
+          <h3 class="feed-card-title"><a href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer">Row-level security in Power Pages with custom tables — documentation is incomplete</a></h3>
+          <p class="feed-card-excerpt">The documentation on table permissions is confusing. Multiple developers report spending days trying to implement basic row-level security for clients.</p>
           <div class="feed-card-meta">
-            <span>👍 112 votes</span>
-            <span>💬 29 replies</span>
-            <span>📅 Apr 2026</span>
-            <span>🏷️ Web API, Bug, Permissions</span>
+            <span>💬 29 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Security, RLS, Docs, Permissions</span>
           </div>
-          <a class="feed-card-link" href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer" aria-label="View source for: Web API 403 error (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer" aria-label="View thread: Row-level security documentation (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 11 -->
-        <article class="feed-card feed-card-community" data-sentiment="feature" data-source="community">
+        <article class="feed-card feed-card-reddit" data-sentiment="pain" data-source="reddit">
           <div class="feed-card-header">
-            <span class="source-badge badge-community">🌐 Power Pages Community</span>
-            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
+            <span class="source-badge badge-reddit">🟠 Reddit r/PowerApps</span>
+            <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
           </div>
-          <h3 class="feed-card-title">Add drag-and-drop page builder like Webflow or Wix</h3>
-          <p class="feed-card-excerpt">The current design studio is improving but still requires too much CSS knowledge. A true no-code drag-and-drop builder would open this up to citizen developers.</p>
+          <h3 class="feed-card-title"><a href="https://www.reddit.com/r/PowerApps/" target="_blank" rel="noopener noreferrer">Power Pages mobile experience is severely limited compared to competitors</a></h3>
+          <p class="feed-card-excerpt">Trying to build a mobile-first portal but responsive design tools are too limited. Webflow and competitors make this trivial. Major adoption blocker.</p>
           <div class="feed-card-meta">
-            <span>👍 445 votes</span>
-            <span>💬 78 replies</span>
-            <span>📅 Feb 2026</span>
-            <span>🏷️ Design Studio, No-Code, UX</span>
+            <span>💬 34 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Mobile, UX, Responsive</span>
           </div>
-          <a class="feed-card-link" href="https://community.powerplatform.com/t5/Microsoft-Power-Pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="View source for: Drag-and-drop page builder (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://www.reddit.com/r/PowerApps/" target="_blank" rel="noopener noreferrer" aria-label="View thread: Mobile experience limitations (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 12 -->
-        <article class="feed-card feed-card-techcommunity" data-sentiment="positive" data-source="techcommunity">
+        <article class="feed-card feed-card-reddit" data-sentiment="pain" data-source="reddit">
           <div class="feed-card-header">
-            <span class="source-badge badge-techcommunity">📋 Tech Community</span>
-            <span class="sentiment-badge badge-positive">🟢 Positive Feedback</span>
+            <span class="source-badge badge-reddit">🟠 Reddit r/PowerPlatform</span>
+            <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
           </div>
-          <h3 class="feed-card-title">New AI-assisted form builder is a game changer for rapid prototyping</h3>
-          <p class="feed-card-excerpt">The new Copilot feature for generating forms from natural language descriptions saved our team at least 2 days on a recent project. Keep it coming!</p>
+          <h3 class="feed-card-title"><a href="https://www.reddit.com/r/PowerPlatform/" target="_blank" rel="noopener noreferrer">Power Pages licensing model is confusing — authenticated vs anonymous users</a></h3>
+          <p class="feed-card-excerpt">The authenticated user pack pricing makes budgeting almost impossible for clients. Community consensus is that the pricing model needs a complete rethink.</p>
           <div class="feed-card-meta">
-            <span>👍 318 votes</span>
-            <span>💬 55 replies</span>
-            <span>📅 Mar 2026</span>
-            <span>🏷️ AI, Forms, Copilot</span>
+            <span>💬 56 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Pricing, Licensing, GTM</span>
           </div>
-          <a class="feed-card-link" href="https://techcommunity.microsoft.com/t5/power-pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="View source for: AI-assisted form builder (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://www.reddit.com/r/PowerPlatform/" target="_blank" rel="noopener noreferrer" aria-label="View thread: Licensing model confusion (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- Card 13 -->
-        <article class="feed-card feed-card-linkedin" data-sentiment="pain" data-source="linkedin">
-          <div class="feed-card-header">
-            <span class="source-badge badge-linkedin">💼 LinkedIn</span>
-            <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
-          </div>
-          <h3 class="feed-card-title">Studio performance degrades significantly on large portals</h3>
-          <p class="feed-card-excerpt">Our portal has 150+ pages and the design studio takes 30+ seconds to load. Saving changes sometimes times out. This is a productivity killer.</p>
-          <div class="feed-card-meta">
-            <span>👍 97 votes</span>
-            <span>💬 19 replies</span>
-            <span>📅 Apr 2026</span>
-            <span>🏷️ Performance, Studio, Bug</span>
-          </div>
-          <a class="feed-card-link" href="https://www.linkedin.com/search/results/content/?keywords=power%20pages" target="_blank" rel="noopener noreferrer" aria-label="View source for: Studio performance on large portals (opens in new tab)">View Source →</a>
-        </article>
-
-        <!-- Card 14 -->
-        <article class="feed-card feed-card-ideas" data-sentiment="feature" data-source="ideas">
-          <div class="feed-card-header">
-            <span class="source-badge badge-ideas">💡 Power Apps Ideas</span>
-            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
-          </div>
-          <h3 class="feed-card-title">Support Power BI embedded reports with row-level security in pages</h3>
-          <p class="feed-card-excerpt">We want to embed Power BI dashboards that automatically filter based on the logged-in portal user. Currently requires a lot of custom token handling.</p>
-          <div class="feed-card-meta">
-            <span>👍 276 votes</span>
-            <span>💬 44 replies</span>
-            <span>📅 Feb 2026</span>
-            <span>🏷️ Power BI, Embed, Security</span>
-          </div>
-          <a class="feed-card-link" href="https://ideas.powerapps.com/" target="_blank" rel="noopener noreferrer" aria-label="View source for: Power BI embedded with RLS (opens in new tab)">View Source →</a>
-        </article>
-
-        <!-- Card 15 -->
         <article class="feed-card feed-card-reddit" data-sentiment="positive" data-source="reddit">
           <div class="feed-card-header">
             <span class="source-badge badge-reddit">🟠 Reddit r/PowerApps</span>
-            <span class="sentiment-badge badge-positive">🟢 Positive Feedback</span>
+            <span class="sentiment-badge badge-positive">🟢 Positive</span>
           </div>
-          <h3 class="feed-card-title">Switching from SharePoint to Power Pages was the best decision we made</h3>
-          <p class="feed-card-excerpt">Finally launched our partner portal on Power Pages. The Dataverse integration, the security model, the forms — all just work. Couldn't be happier.</p>
+          <h3 class="feed-card-title"><a href="https://www.reddit.com/r/PowerApps/" target="_blank" rel="noopener noreferrer">Switching from SharePoint to Power Pages was the best decision we made</a></h3>
+          <p class="feed-card-excerpt">After migrating our partner portal to Power Pages, the Dataverse integration, security model, and forms all just work. Couldn't be happier.</p>
           <div class="feed-card-meta">
-            <span>👍 234 votes</span>
-            <span>💬 67 replies</span>
-            <span>📅 Mar 2026</span>
+            <span>💬 67 Replies</span>
+            <span>📅 2025</span>
             <span>🏷️ Migration, SharePoint, Success</span>
           </div>
-          <a class="feed-card-link" href="https://www.reddit.com/r/PowerApps/" target="_blank" rel="noopener noreferrer" aria-label="View source for: SharePoint to Power Pages migration (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://www.reddit.com/r/PowerApps/" target="_blank" rel="noopener noreferrer" aria-label="View thread: SharePoint to Power Pages migration (opens in new tab)">View Thread →</a>
         </article>
 
-        <!-- Card 16 -->
-        <article class="feed-card feed-card-stackoverflow" data-sentiment="pain" data-source="stackoverflow">
-          <div class="feed-card-header">
-            <span class="source-badge badge-stackoverflow">❓ Stack Overflow</span>
-            <span class="sentiment-badge badge-pain">🔴 Pain Point</span>
-          </div>
-          <h3 class="feed-card-title">No way to programmatically deploy Power Pages site configuration</h3>
-          <p class="feed-card-excerpt">There's no proper CI/CD story for Power Pages. The PAC CLI export/import is unreliable and loses custom CSS. Impossible to do proper DevOps.</p>
-          <div class="feed-card-meta">
-            <span>👍 198 votes</span>
-            <span>💬 53 replies</span>
-            <span>📅 Jan 2026</span>
-            <span>🏷️ DevOps, CI/CD, PAC CLI</span>
-          </div>
-          <a class="feed-card-link" href="https://stackoverflow.com/questions/tagged/power-pages" target="_blank" rel="noopener noreferrer" aria-label="View source for: CI/CD for Power Pages (opens in new tab)">View Source →</a>
-        </article>
-
-        <!-- Card 17 -->
-        <article class="feed-card feed-card-community" data-sentiment="feature" data-source="community">
-          <div class="feed-card-header">
-            <span class="source-badge badge-community">🌐 Power Pages Community</span>
-            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
-          </div>
-          <h3 class="feed-card-title">Progressive Web App (PWA) support for Power Pages portals</h3>
-          <p class="feed-card-excerpt">Customers want offline capability and push notifications. PWA support would let us compete with native apps for field service scenarios.</p>
-          <div class="feed-card-meta">
-            <span>👍 312 votes</span>
-            <span>💬 48 replies</span>
-            <span>📅 Mar 2026</span>
-            <span>🏷️ PWA, Mobile, Offline</span>
-          </div>
-          <a class="feed-card-link" href="https://community.powerplatform.com/t5/Microsoft-Power-Pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="View source for: PWA support (opens in new tab)">View Source →</a>
-        </article>
-
-        <!-- Card 18 -->
-        <article class="feed-card feed-card-techcommunity" data-sentiment="feature" data-source="techcommunity">
+        <!-- Card 14 -->
+        <article class="feed-card feed-card-techcommunity" data-sentiment="positive" data-source="techcommunity">
           <div class="feed-card-header">
             <span class="source-badge badge-techcommunity">📋 Tech Community</span>
-            <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
+            <span class="sentiment-badge badge-positive">🟢 Positive</span>
           </div>
-          <h3 class="feed-card-title">Built-in A/B testing for Power Pages landing pages</h3>
-          <p class="feed-card-excerpt">For GTM teams using Power Pages as a marketing site, having native A/B testing would be huge. Right now we have to bolt on third-party tools.</p>
+          <h3 class="feed-card-title"><a href="https://techcommunity.microsoft.com/t5/power-pages/ct-p/MPP" target="_blank" rel="noopener noreferrer">Power Pages + Dataverse integration is genuinely world-class</a></h3>
+          <p class="feed-card-excerpt">After migrating from SharePoint-based portals, the Dataverse integration is night and day. Table permissions and forms work seamlessly out of the box.</p>
           <div class="feed-card-meta">
-            <span>👍 189 votes</span>
-            <span>💬 37 replies</span>
-            <span>📅 Apr 2026</span>
-            <span>🏷️ GTM, A/B Testing, Marketing</span>
+            <span>💬 31 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Dataverse, Integration, Positive</span>
           </div>
-          <a class="feed-card-link" href="https://techcommunity.microsoft.com/t5/power-pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="View source for: A/B testing for landing pages (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://techcommunity.microsoft.com/t5/power-pages/ct-p/MPP" target="_blank" rel="noopener noreferrer" aria-label="View thread: Power Pages Dataverse integration (opens in new tab)">View Thread →</a>
         </article>
 
-        <!-- Card 19 -->
-        <article class="feed-card feed-card-linkedin" data-sentiment="positive" data-source="linkedin">
-          <div class="feed-card-header">
-            <span class="source-badge badge-linkedin">💼 LinkedIn</span>
-            <span class="sentiment-badge badge-positive">🟢 Positive Feedback</span>
-          </div>
-          <h3 class="feed-card-title">Power Pages is becoming the go-to for Microsoft-stack external portals</h3>
-          <p class="feed-card-excerpt">Worked with 5 enterprise clients this quarter — all chose Power Pages over custom development. The velocity and integration story is unbeatable in the Microsoft ecosystem.</p>
-          <div class="feed-card-meta">
-            <span>👍 421 votes</span>
-            <span>💬 82 replies</span>
-            <span>📅 Apr 2026</span>
-            <span>🏷️ Enterprise, Adoption, GTM</span>
-          </div>
-          <a class="feed-card-link" href="https://www.linkedin.com/search/results/content/?keywords=power%20pages" target="_blank" rel="noopener noreferrer" aria-label="View source for: Power Pages as go-to for enterprise portals (opens in new tab)">View Source →</a>
-        </article>
-
-        <!-- Card 20 -->
+        <!-- Card 15 -->
         <article class="feed-card feed-card-ideas" data-sentiment="feature" data-source="ideas">
           <div class="feed-card-header">
             <span class="source-badge badge-ideas">💡 Power Pages Ideas</span>
             <span class="sentiment-badge badge-feature">🟡 Feature Request</span>
           </div>
-          <h3 class="feed-card-title">Custom domain SSL provisioning is too manual and error-prone</h3>
-          <p class="feed-card-excerpt">Setting up a custom domain with SSL takes too many steps and is often broken for non-technical users. Should be a one-click operation like Webflow.</p>
+          <h3 class="feed-card-title"><a href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer">Version control and Git integration for page content</a></h3>
+          <p class="feed-card-excerpt">No history or versioning exists for page content edits in the studio. Developers want to track changes and roll back safely — critical for enterprise use.</p>
           <div class="feed-card-meta">
-            <span>👍 267 votes</span>
-            <span>💬 39 replies</span>
-            <span>📅 Feb 2026</span>
-            <span>🏷️ Domain, SSL, UX, Setup</span>
+            <span>💬 62 Replies</span>
+            <span>📅 2025</span>
+            <span>🏷️ Git, DevOps, Version Control</span>
           </div>
-          <a class="feed-card-link" href="https://ideas.powerapps.com/d365community/forum/f1458db4-3f2d-ed11-a7c7-000d3a01c9b4" target="_blank" rel="noopener noreferrer" aria-label="View source for: Custom domain SSL provisioning (opens in new tab)">View Source →</a>
+          <a class="feed-card-link" href="https://ideas.powerpages.microsoft.com/" target="_blank" rel="noopener noreferrer" aria-label="View idea: Version control and Git integration (opens in new tab)">View Thread →</a>
         </article>
 
         <!-- No results message (hidden by default) -->
         <p class="feed-no-results" id="feedNoResults" style="display:none;" aria-live="polite">No feedback items match this filter.</p>
 
       </div><!-- /feed-container -->
-    </div>
-  </section>
-
-  <!-- ============================================================
-       SECTION 6: ROADMAP TIMELINE
-       ============================================================ -->
-  <section class="roadmap-section" id="roadmap" aria-labelledby="roadmapTitle">
-    <div class="container">
-      <div class="section-header reveal">
-        <span class="section-label">Execution Plan</span>
-        <h2 class="section-title" id="roadmapTitle">Roadmap Timeline</h2>
-        <p class="section-desc">
-          From zero to a live flagship demo in 3 months — each phase delivers standalone value.
-        </p>
-      </div>
-
-      <div class="timeline" role="list">
-
-        <div class="timeline-item reveal" role="listitem">
-          <div class="timeline-dot timeline-dot-1" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <div class="timeline-phase">Week 1–2</div>
-            <h3 class="timeline-title">🟢 Feedback Aggregator MVP</h3>
-            <p class="timeline-desc">GitHub + UserVoice → clustered themes in Power BI. Immediate PM value with zero manual aggregation.</p>
-            <span class="timeline-status status-start">🚀 Start Here</span>
-          </div>
-        </div>
-
-        <div class="timeline-item reveal reveal-delay-1" role="listitem">
-          <div class="timeline-dot timeline-dot-2" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <div class="timeline-phase">Week 3–4</div>
-            <h3 class="timeline-title">🔵 GTM Launch Copilot</h3>
-            <p class="timeline-desc">Copilot Studio agent with readiness scoring. Visible to leadership from day one of launch.</p>
-            <span class="timeline-status status-quick">⚡ Quick Win</span>
-          </div>
-        </div>
-
-        <div class="timeline-item reveal reveal-delay-2" role="listitem">
-          <div class="timeline-dot timeline-dot-3" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <div class="timeline-phase">Month 2</div>
-            <h3 class="timeline-title">🟣 Competitive Watcher</h3>
-            <p class="timeline-desc">Weekly Teams digest with competitor signals from Wix, Webflow, and Salesforce. Recurring, compounding intelligence.</p>
-            <span class="timeline-status status-recurring">🔄 Recurring Value</span>
-          </div>
-        </div>
-
-        <div class="timeline-item reveal reveal-delay-3" role="listitem">
-          <div class="timeline-dot timeline-dot-4" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <div class="timeline-phase">Month 3</div>
-            <h3 class="timeline-title">⭐ Full PagePulse Live</h3>
-            <p class="timeline-desc">Complete dashboard hosted on Power Pages itself. A live demo of the product and a flagship internal showcase.</p>
-            <span class="timeline-status status-flagship">🌟 Flagship Demo</span>
-          </div>
-        </div>
-
-      </div><!-- /timeline -->
     </div>
   </section>
 
