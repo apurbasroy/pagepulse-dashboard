@@ -256,4 +256,52 @@
     }, { passive: true });
   }
 
+  /* --------------------------------------------------
+     10. FEEDBACK FEED FILTER PILLS
+  -------------------------------------------------- */
+  const filterPills = document.querySelectorAll('.filter-pill');
+  const feedCards = document.querySelectorAll('.feed-card');
+  const feedNoResults = document.getElementById('feedNoResults');
+
+  function applyFeedFilter(activeFilter) {
+    var visibleCount = 0;
+
+    feedCards.forEach(function (card) {
+      var sentiment = card.getAttribute('data-sentiment');
+      var source = card.getAttribute('data-source');
+      var show = false;
+
+      if (activeFilter === 'all') {
+        show = true;
+      } else if (activeFilter === 'pain' && sentiment === 'pain') {
+        show = true;
+      } else if (activeFilter === 'feature' && sentiment === 'feature') {
+        show = true;
+      } else if (activeFilter === 'positive' && sentiment === 'positive') {
+        show = true;
+      } else if (source === activeFilter) {
+        show = true;
+      }
+
+      if (show) {
+        card.classList.remove('feed-hidden');
+        visibleCount++;
+      } else {
+        card.classList.add('feed-hidden');
+      }
+    });
+
+    if (feedNoResults) {
+      feedNoResults.style.display = visibleCount === 0 ? 'block' : 'none';
+    }
+  }
+
+  filterPills.forEach(function (pill) {
+    pill.addEventListener('click', function () {
+      filterPills.forEach(function (p) { p.classList.remove('active'); });
+      this.classList.add('active');
+      applyFeedFilter(this.getAttribute('data-filter'));
+    });
+  });
+
 })();
