@@ -284,9 +284,9 @@ img { max-width: 100%; }
   animation: fadeInDown 0.9s ease 0.1s both;
 }
 
-.hero-logo .bolt { display: inline-block; animation: spin 3s linear infinite; }
+.hero-logo .bolt { display: inline-block; animation: wiggle 3s linear infinite; }
 
-@keyframes spin {
+@keyframes wiggle {
   0%, 90%, 100% { transform: rotate(0deg); }
   95% { transform: rotate(20deg); }
 }
@@ -689,7 +689,7 @@ section {
 .tech-badge {
   background: rgba(0, 120, 212, 0.1);
   color: var(--primary);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   padding: 0.25rem 0.625rem;
   border-radius: 6px;
@@ -784,7 +784,7 @@ section {
 .arch-pill {
   padding: 0.4375rem 1rem;
   border-radius: 100px;
-  font-size: 0.84375rem;
+  font-size: 0.875rem;
   font-weight: 600;
   border: 1.5px solid;
 }

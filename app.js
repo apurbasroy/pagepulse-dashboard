@@ -69,7 +69,7 @@
       const target = document.querySelector(this.getAttribute('href'));
       if (target) {
         e.preventDefault();
-        const offset = 72; // navbar height
+        const offset = 64; // navbar height (matches CSS .navbar height: 64px)
         const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
         window.scrollTo({ top: top, behavior: 'smooth' });
       }
